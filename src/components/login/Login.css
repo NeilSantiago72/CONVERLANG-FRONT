@@ -1,0 +1,47 @@
+.loginContainer {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  border-radius: 22px;
+  padding: 28px;
+  width: min(460px, 100%);
+}
+
+.loginContainer h3 {
+  margin: 0 0 14px;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: .2px;
+}
+
+/* formulario */
+.loginForm {
+  display: grid;
+  gap: 16px;
+}
+
+.loginForm label {
+  display: block;
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.loginForm input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: #fafafa;
+  outline: none;
+  transition: border .15s ease, box-shadow .15s ease, background .15s ease;
+  font-size: 15px;
+}
+
+.loginForm input:focus {
+  border-color: transparent;
+  background: #fff;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ring) 25%, transparent);
+}
+
+/* Removed conflicting button styles to allow .btn-primary from Authentication.css to apply */

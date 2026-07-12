@@ -1,0 +1,343 @@
+{
+  "users": [
+    {
+      "id": "5008",
+      "first_name": "Carlos",
+      "last_name": "Perez",
+      "email": "chruiz@gmail.com",
+      "password": "marzo1998"
+    },
+    {
+      "id": "deb3",
+      "first_name": "Pepo",
+      "last_name": "Rojo",
+      "email": "fwef@gmail.com",
+      "password": "312wefwe"
+    },
+    {
+      "id": "fc93",
+      "first_name": "khbhj",
+      "last_name": "ytftu",
+      "email": "uyguy@jbhiu.com",
+      "password": "iuhiu"
+    },
+    {
+      "id": "a1f4",
+      "first_name": "Laura",
+      "last_name": "Gómez",
+      "email": "laura.gomez@example.com",
+      "password": "pass1234"
+    },
+    {
+      "id": "b3e7",
+      "first_name": "Carlos",
+      "last_name": "Martínez",
+      "email": "carlos.martinez@example.com",
+      "password": "qwerty89"
+    },
+    {
+      "id": "c9d1",
+      "first_name": "Sofía",
+      "last_name": "Ramírez",
+      "email": "sofia.ramirez@example.com",
+      "password": "abcd5678"
+    },
+    {
+      "id": "d4e5",
+      "first_name": "Luis",
+      "last_name": "Fernández",
+      "email": "luis.fernandez@example.com",
+      "password": "mypass99"
+    },
+    {
+      "id": "e8f2",
+      "first_name": "María",
+      "last_name": "Torres",
+      "email": "maria.torres@example.com",
+      "password": "zxcv1234"
+    },
+    {
+      "id": "f5a3",
+      "first_name": "Andrés",
+      "last_name": "Hernández",
+      "email": "andres.hernandez@example.com",
+      "password": "password1"
+    },
+    {
+      "id": "g7b9",
+      "first_name": "Claudia",
+      "last_name": "Castro",
+      "email": "claudia.castro@example.com",
+      "password": "pass5678"
+    },
+    {
+      "id": "h2c8",
+      "first_name": "Javier",
+      "last_name": "Mendoza",
+      "email": "javier.mendoza@example.com",
+      "password": "admin123"
+    },
+    {
+      "id": "i6d4",
+      "first_name": "Patricia",
+      "last_name": "Navarro",
+      "email": "patricia.navarro@example.com",
+      "password": "securepw"
+    },
+    {
+      "id": "j9e5",
+      "first_name": "Raúl",
+      "last_name": "Ortega",
+      "email": "raul.ortega@example.com",
+      "password": "12345678"
+    },
+    {
+      "id": "k1f6",
+      "first_name": "Elena",
+      "last_name": "Vargas",
+      "email": "elena.vargas@example.com",
+      "password": "mypassword"
+    },
+    {
+      "id": "l8g2",
+      "first_name": "Fernando",
+      "last_name": "Silva",
+      "email": "fernando.silva@example.com",
+      "password": "testpass"
+    },
+    {
+      "id": "m4h7",
+      "first_name": "Lucía",
+      "last_name": "Ríos",
+      "email": "lucia.rios@example.com",
+      "password": "p4ssw0rd"
+    },
+    {
+      "id": "n2i9",
+      "first_name": "Mateo",
+      "last_name": "Morales",
+      "email": "mateo.morales@example.com",
+      "password": "pw123456"
+    },
+    {
+      "id": "o5j1",
+      "first_name": "Valentina",
+      "last_name": "Santos",
+      "email": "valentina.santos@example.com",
+      "password": "loginpass"
+    },
+    {
+      "id": "p7k4",
+      "first_name": "Gabriel",
+      "last_name": "Pérez",
+      "email": "gabriel.perez@example.com",
+      "password": "access2024"
+    },
+    {
+      "id": "q3l8",
+      "first_name": "Isabella",
+      "last_name": "López",
+      "email": "isabella.lopez@example.com",
+      "password": "openpass"
+    },
+    {
+      "id": "3fc6",
+      "first_name": "efwf",
+      "last_name": "ewfwef",
+      "email": "ewfew@gmail.com",
+      "password": "wfewfwefwefwefwef",
+      "confirmPassword": "wfewfwefwefwefwef",
+      "birth_date": "2025-09-10",
+      "country_id": "BR",
+      "gender": "femenino",
+      "native_lang_id": "ES",
+      "target_lang_id": "PT",
+      "description": "regergre"
+    },
+    {
+      "id": "0711",
+      "first_name": "efwf",
+      "last_name": "ewfwef",
+      "email": "ewfew@gmail.com",
+      "password": "wfewfwefwefwefwef",
+      "confirmPassword": "wfewfwefwefwefwef",
+      "birth_date": "2025-09-10",
+      "country_id": "BR",
+      "gender": "femenino",
+      "native_lang_id": "ES",
+      "target_lang_id": "PT",
+      "description": "regergre"
+    },
+    {
+      "id": "b716",
+      "first_name": "efwf",
+      "last_name": "wefwef",
+      "email": "wewefwe@gmail.com",
+      "password": "jewfewfwefweffwef",
+      "birth_date": "2025-09-09",
+      "country_id": "CO",
+      "gender": "masculino",
+      "native_lang_id": "ES",
+      "target_lang_id": "EN",
+      "description": "fwefewf"
+    },
+    {
+      "id": "135e",
+      "first_name": "fewf",
+      "last_name": "ewfwef",
+      "email": "efwefwefe@gmail.com",
+      "password": "efwefewfwef",
+      "birth_date": "2025-09-17",
+      "country_id": "CO",
+      "gender": "masculino",
+      "role": "profesor",
+      "native_lang_id": "ES",
+      "target_lang_id": "EN",
+      "description": "ewfewfw"
+    }
+  ],
+  "datachart": [
+    {
+      "name": "Day 0",
+      "sesiones": 0,
+      "id": "a66d"
+    },
+    {
+      "name": "Day 10",
+      "sesiones": 2,
+      "id": "5e6b"
+    },
+    {
+      "name": "Day 20",
+      "sesiones": 5,
+      "id": "2e78"
+    },
+    {
+      "name": "Day 30",
+      "sesiones": 60,
+      "id": "46b3"
+    }
+  ],
+  "chats": [
+    {
+      "id": "c001",
+      "message": "Hola",
+      "sender": 1,
+      "date": "2025-09-15 14:23:00"
+    },
+    {
+      "id": "c002",
+      "message": "Hola, ¿cómo estás?",
+      "sender": 2,
+      "date": "2025-09-15 14:23:03"
+    },
+    {
+      "id": "c003",
+      "message": "Bien, ¿y tú?",
+      "sender": 1,
+      "date": "2025-09-15 14:23:06"
+    },
+    {
+      "id": "c004",
+      "message": "También bien, gracias.",
+      "sender": 2,
+      "date": "2025-09-15 14:23:09"
+    },
+    {
+      "id": "c005",
+      "message": "¿Qué haces?",
+      "sender": 1,
+      "date": "2025-09-15 14:23:12"
+    },
+    {
+      "id": "c006",
+      "message": "Trabajando un poco.",
+      "sender": 2,
+      "date": "2025-09-15 14:23:15"
+    },
+    {
+      "id": "c007",
+      "message": "Ah, entiendo.",
+      "sender": 1,
+      "date": "2025-09-15 14:23:18"
+    },
+    {
+      "id": "c008",
+      "message": "¿Y tú? ¿Descansando?",
+      "sender": 2,
+      "date": "2025-09-15 14:23:21"
+    },
+    {
+      "id": "c009",
+      "message": "Sí, viendo algo de series.",
+      "sender": 1,
+      "date": "2025-09-15 14:23:24"
+    },
+    {
+      "id": "c010",
+      "message": "Qué bien, ¿cuál ves?",
+      "sender": 2,
+      "date": "2025-09-15 14:23:27"
+    },
+    {
+      "id": "c011",
+      "message": "Una nueva en Netflix.",
+      "sender": 1,
+      "date": "2025-09-15 14:23:30"
+    },
+    {
+      "id": "c012",
+      "message": "¿Está buena?",
+      "sender": 2,
+      "date": "2025-09-15 14:23:33"
+    },
+    {
+      "id": "c013",
+      "message": "Sí, bastante interesante.",
+      "sender": 1,
+      "date": "2025-09-15 14:23:36"
+    },
+    {
+      "id": "c014",
+      "message": "Después me pasas el nombre.",
+      "sender": 2,
+      "date": "2025-09-15 14:23:39"
+    },
+    {
+      "id": "c015",
+      "message": "Claro que sí.",
+      "sender": 1,
+      "date": "2025-09-15 14:23:42"
+    },
+    {
+      "id": "c016",
+      "message": "Gracias!",
+      "sender": 2,
+      "date": "2025-09-15 14:23:45"
+    },
+    {
+      "id": "c017",
+      "message": "¿Vas a estar libre más tarde?",
+      "sender": 1,
+      "date": "2025-09-15 14:23:48"
+    },
+    {
+      "id": "c018",
+      "message": "Sí, después de las 6.",
+      "sender": 2,
+      "date": "2025-09-15 14:23:51"
+    },
+    {
+      "id": "c019",
+      "message": "Perfecto, hablamos luego.",
+      "sender": 1,
+      "date": "2025-09-15 14:23:54"
+    },
+    {
+      "id": "c020",
+      "message": "Dale, cuídate.",
+      "sender": 2,
+      "date": "2025-09-15 14:23:57"
+    }
+  ]
+}

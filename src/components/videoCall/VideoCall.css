@@ -1,0 +1,595 @@
+/* ===============================
+   RESET / BASE
+================================ */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* ===============================
+   TOKENS — Dashboard iOS style
+================================ */
+:root {
+  --bg: #F2F2F7;
+  --card: #FFFFFF;
+  --card-soft: #F4F6FF;
+  --text: #1C1C1E;
+  --text-light: #8E8E93;
+  --border: #C6C6C8;
+  --border-light: #E5E5EA;
+
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --radius-pill: 999px;
+  --shadow: 0 10px 25px rgba(0, 0, 0, .05);
+  --shadow-md: 0 12px 28px rgba(0, 0, 0, 0.08);
+  --gradient-primary: linear-gradient(210deg, #5b6cff, #3a2bf0 55%, #2b23c9 100%);
+  --gradient-self: linear-gradient(135deg, #5b6cff 0%, #3a2bf0 100%);
+
+  --sidebar-width: 88px;
+}
+
+/* ===============================
+   LAYOUT GENERAL
+================================ */
+.videoCallMainContainer {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1.5rem;
+
+  height: 100dvh;
+
+  background: var(--bg);
+}
+
+/* ===============================
+   VIDEO AREA
+================================ */
+.videoArea {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 0;
+}
+
+/* Contenedor de cámara remota */
+.videoWrapper {
+  position: relative;
+  background: var(--card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  border: 0.5px solid var(--border-light);
+
+  width: 100%;
+  max-width: 650px;
+
+  aspect-ratio: 1 / 1;
+
+  overflow: hidden;
+}
+
+.videoBox {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-lg);
+  object-fit: cover;
+  background: black;
+}
+
+/* ===============================
+   PIP LOCAL VIDEO
+================================ */
+.pipVideo {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+
+  width: 28%;
+  aspect-ratio: 1 / 1;
+  border-radius: var(--radius-lg);
+
+  object-fit: cover;
+  background: black;
+  border: 3px solid var(--card);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+
+  z-index: 20;
+  transition: transform 0.15s ease;
+}
+
+.pipVideo:hover {
+  transform: scale(1.05);
+}
+
+/* ===============================
+   CONTROLES (Mute, Cam, End)
+================================ */
+.controlsContainer {
+  position: absolute;
+  bottom: 0.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  z-index: 30;
+
+  background: rgba(0, 0, 0, 0.55);
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius-pill);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.controlBtn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.25, 0.8, 0.25, 1);
+
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+.controlBtn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.08);
+}
+
+/* Estado "apagado" (rojo) para mic/cam */
+.controlBtn.off {
+  background: #ef4444;
+  color: white;
+  position: relative;
+}
+
+/* Botón de colgar específico */
+.hangupBtn {
+  background: #dc2626;
+  width: 52px;
+  height: 52px;
+  font-size: 1.5rem;
+  margin-left: 0.5rem;
+}
+
+.hangupBtn:hover {
+  background: #b91c1c;
+  transform: scale(1.1);
+}
+
+/* ===============================
+   CHAT LATERAL
+================================ */
+.videoChatContainer {
+  flex: 1;
+  background: var(--card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  border: 0.5px solid var(--border-light);
+
+  display: flex;
+  flex-direction: column;
+  min-width: 280px;
+  max-width: 380px;
+
+  padding: 1rem;
+
+  min-height: 0;
+}
+
+.videoChatTitle {
+  margin: 0;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid var(--border-light);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text);
+  flex-shrink: 0;
+}
+
+.videoChatMessages {
+  flex: 1;
+  margin-top: 1rem;
+  overflow-y: auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+
+  min-height: 0;
+}
+
+/* Mensajes */
+.selfVideoMessage,
+.otherVideoMessage {
+  padding: 0.6rem 1rem;
+  max-width: 75%;
+  border-radius: 1rem;
+  font-size: 0.95rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  word-break: break-word;
+}
+
+.selfVideoMessage {
+  align-self: flex-end;
+  background: var(--gradient-self);
+  color: white;
+  border-bottom-right-radius: 0.2rem;
+}
+
+.otherVideoMessage {
+  align-self: flex-start;
+  background: var(--card-soft);
+  color: var(--text);
+  border: 0.5px solid var(--border-light);
+  border-bottom-left-radius: 0.2rem;
+}
+
+.messageMeta {
+  font-size: 0.75rem;
+  opacity: 0.7;
+  margin-bottom: 3px;
+}
+
+/* Input */
+.videoChatInputArea {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.videoChatInput {
+  flex: 1;
+  height: 2.8rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-light);
+  background: linear-gradient(135deg, #ffffff 0%, #f5f5f7 100%);
+  color: var(--text);
+
+  padding-left: 1rem;
+  font-size: 16px;
+
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.videoChatInput:focus {
+  background: #fff;
+  border-color: #007AFF;
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.12);
+}
+
+.videoChatSendBtn {
+  padding: 0 1.2rem;
+  height: 2.8rem;
+  border-radius: var(--radius-pill);
+  background: var(--gradient-primary);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 4px 14px rgba(91, 108, 255, 0.3);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.videoChatSendBtn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(91, 108, 255, 0.45);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+/* Desktop mediano */
+@media (max-width: 1200px) {
+  .videoChatContainer {
+    max-width: 320px;
+  }
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .videoChatContainer {
+    max-width: 280px;
+  }
+}
+
+/* Tablet vertical / Mobile */
+@media (max-width: 768px) {
+  .videoCallMainContainer {
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1rem;
+
+    height: 100dvh;
+    overflow: hidden;
+  }
+
+  .videoArea {
+    flex: none;
+  }
+
+  .videoWrapper {
+    max-width: none;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    border-radius: var(--radius-md);
+  }
+
+  .videoBox {
+    border-radius: var(--radius-md);
+  }
+
+  .pipVideo {
+    width: 34%;
+    bottom: 0.7rem;
+    right: 0.7rem;
+    border-radius: var(--radius-md);
+  }
+
+  .endCallBtn {
+    bottom: 0.7rem;
+    left: 0.7rem;
+    font-size: 0.8rem;
+    padding: 0.55rem 1rem;
+  }
+
+  .videoChatContainer {
+    flex: 1;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    padding: 0.9rem;
+    border-radius: var(--radius-md);
+
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .videoChatMessages {
+    flex: 1;
+    overflow-y: auto;
+    min-height: 0;
+  }
+}
+
+/* Mobile pequeño */
+@media (max-width: 540px) {
+  .videoCallMainContainer {
+    padding: 0.85rem;
+  }
+
+  .videoWrapper {
+    aspect-ratio: 16 / 11;
+  }
+
+  .pipVideo {
+    width: 40%;
+  }
+
+  .videoChatTitle {
+    font-size: 1rem;
+  }
+
+  .videoChatInput {
+    font-size: 16px;
+  }
+
+  .videoChatSendBtn {
+    padding: 0 1rem;
+    font-size: 0.9rem;
+  }
+
+  .selfVideoMessage,
+  .otherVideoMessage {
+    max-width: 88%;
+    font-size: 0.93rem;
+  }
+}
+
+/* ===============================
+   PRE-CALL LANGUAGE SELECTION
+================================ */
+.pre-call-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100dvh;
+  background: var(--bg);
+  padding: 1rem;
+}
+
+.language-selection-card {
+  background: var(--card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  border: 0.5px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.pre-call-title {
+  margin: 0;
+  color: var(--text);
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.pre-call-subtitle {
+  margin: 0;
+  color: var(--text-light);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.language-dropdown {
+  width: 100%;
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  font-size: 1.1rem;
+  background-color: var(--card-soft);
+  color: var(--text);
+  outline: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  appearance: none;
+}
+
+.language-dropdown:focus {
+  border-color: #007AFF;
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.12);
+}
+
+.pre-call-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-top: 0.5rem;
+}
+
+.start-session-btn {
+  background: var(--gradient-primary);
+  color: white;
+  border: none;
+  padding: 1rem;
+  border-radius: var(--radius-pill);
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(91, 108, 255, 0.3);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.start-session-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(91, 108, 255, 0.45);
+}
+
+.cancel-session-btn {
+  background: transparent;
+  color: var(--text-light);
+  border: 1px solid transparent;
+  padding: 0.8rem;
+  border-radius: var(--radius-pill);
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.cancel-session-btn:hover {
+  color: #dc2626;
+  text-decoration: underline;
+}
+
+/* ================================
+   DARK MODE — iOS tokens
+================================ */
+.dark-mode {
+  --bg: #000000;
+  --card: #1C1C1E;
+  --card-soft: #2C2C2E;
+  --text: #FFFFFF;
+  --text-light: #8E8E93;
+  --border: #38383A;
+  --border-light: #2C2C2E;
+
+  --shadow: 0 10px 25px rgba(0, 0, 0, .6);
+  --shadow-md: 0 12px 28px rgba(0, 0, 0, 0.5);
+}
+
+.dark-mode .videoCallMainContainer {
+  background: var(--bg);
+}
+
+.dark-mode .videoWrapper {
+  background: var(--card);
+  border-color: var(--border);
+  box-shadow: var(--shadow-md);
+}
+
+.dark-mode .videoChatContainer {
+  background: var(--card);
+  border-color: var(--border);
+  box-shadow: var(--shadow-md);
+}
+
+.dark-mode .videoChatTitle {
+  color: #FFFFFF;
+  border-bottom-color: var(--border);
+}
+
+.dark-mode .otherVideoMessage {
+  background: var(--card-soft);
+  border-color: var(--border);
+  color: #FFFFFF;
+}
+
+.dark-mode .selfVideoMessage {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+}
+
+.dark-mode .videoChatInput {
+  background: linear-gradient(135deg, #2C2C2E 0%, #1C1C1E 100%);
+  border-color: var(--border);
+  color: #FFFFFF;
+}
+
+.dark-mode .videoChatInput::placeholder {
+  color: var(--text-light);
+}
+
+.dark-mode .videoChatInput:focus {
+  background: #2C2C2E;
+  border-color: #007AFF;
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.18);
+}
+
+.dark-mode .videoChatSendBtn {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+}
+
+.dark-mode .pipVideo {
+  border-color: var(--card);
+}
+
+.dark-mode .messageMeta {
+  color: var(--text-light);
+}
+
+.dark-mode .language-selection-card {
+  background: var(--card);
+  border-color: var(--border);
+  box-shadow: var(--shadow-md);
+}
+
+.dark-mode .language-dropdown {
+  background: var(--card-soft);
+  color: var(--text);
+  border-color: var(--border);
+}

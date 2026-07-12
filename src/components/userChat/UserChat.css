@@ -1,0 +1,564 @@
+/* ====== RESET / BASE ====== */
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* ====== Tokens — Dashboard iOS style ====== */
+:root {
+  --bg: #F2F2F7;
+  --card: #FFFFFF;
+  --card-soft: #F4F6FF;
+  --text: #1C1C1E;
+  --text-light: #8E8E93;
+  --border: #C6C6C8;
+  --border-light: #E5E5EA;
+
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --radius-pill: 999px;
+  --shadow: 0 10px 25px rgba(0, 0, 0, .05);
+  --shadow-md: 0 12px 28px rgba(0, 0, 0, 0.08);
+  --gradient-primary: linear-gradient(210deg, #5b6cff, #3a2bf0 55%, #2b23c9 100%);
+  --gradient-self: linear-gradient(135deg, #5b6cff 0%, #3a2bf0 100%);
+
+  --sidebar-width: 88px;
+}
+
+/* ====== Layout general ====== */
+.userChatMainContainer {
+  min-height: 100vh;
+  background: var(--bg);
+
+  padding: 2rem 2rem 2rem calc(var(--sidebar-width) + 2rem);
+
+  display: flex;
+  gap: 2rem;
+}
+
+/* =====================================================
+   Panel lateral (lista de chats)
+===================================================== */
+.chatItemsContainer {
+  width: min(360px, 28vw);
+  min-width: 280px;
+
+  background: var(--card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  border: 0.5px solid var(--border-light);
+  padding: 1rem;
+
+  overflow-y: auto;
+  height: 90vh;
+}
+
+/* Header para el boton de volver */
+.chatHeader {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding-bottom: 0.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.chatBackBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: none;
+  border: none;
+  color: var(--ios-blue, #007AFF);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  padding: 0;
+}
+
+.chatBackBtn:hover {
+  opacity: 0.7;
+}
+
+.chatSearchContainer {
+  padding: 10px;
+  background: var(--card-soft);
+  border-radius: 14px;
+  margin-bottom: 10px;
+}
+
+.chatSearchInput {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border-light);
+  outline: none;
+  font-size: 14px;
+  background: linear-gradient(135deg, #ffffff 0%, #f5f5f7 100%);
+  color: var(--text);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.chatSearchInput:focus {
+  border-color: #007AFF;
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.12);
+}
+
+/* Chat item */
+.chatMatchContainer {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.7rem;
+  margin: 0.4rem 0;
+  border-radius: 14px;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.chatMatchContainer:hover {
+  background: var(--card-soft);
+  cursor: pointer;
+  transform: scale(1.01);
+}
+
+/* Foto usuario en lista */
+.userPhoto {
+  width: 2.9rem;
+  height: 2.9rem;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2.5px solid transparent;
+}
+
+.purpleMargin {
+  background: linear-gradient(#fff, #fff) padding-box, var(--gradient-primary) border-box;
+}
+
+.chatNameContainer p {
+  font-weight: 600;
+  color: var(--text);
+  margin: 0;
+}
+
+/* =====================================================
+   Panel principal (mensajes)
+===================================================== */
+.messagesContainer {
+  flex: 1;
+  background: var(--card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  border: 0.5px solid var(--border-light);
+
+  display: flex;
+  flex-direction: column;
+
+  height: 90vh;
+  min-height: 520px;
+}
+
+/* Header del chat */
+.messagesTitle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 1.2rem 1.5rem;
+  border-bottom: 1px solid var(--border-light);
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--text);
+  background: var(--card);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+
+  position: relative;
+}
+
+.chatName {
+  align-self: center;
+  margin-left: 1vh;
+  color: var(--text);
+}
+
+/* Config button */
+.configButton {
+  cursor: pointer;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.configButton:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+}
+
+/* Config menu */
+.configMenu {
+  position: absolute;
+  top: 60px;
+  right: 20px;
+
+  background: var(--card);
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border-light);
+  z-index: 100;
+  width: 200px;
+  overflow: hidden;
+}
+
+.configMenu p {
+  margin: 0;
+  padding: 12px 15px;
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--text);
+  transition: background 0.2s;
+}
+
+.configMenu p:hover {
+  background-color: var(--card-soft);
+}
+
+.configMenu .danger {
+  color: #d9534f;
+}
+
+.configMenu .danger:hover {
+  background-color: #fdecea;
+}
+
+/* =====================================================
+   Lista de mensajes (SCROLL)
+===================================================== */
+.actualMessageContainer {
+  flex: 1;
+  padding: 1.25rem;
+  overflow-y: auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+
+  background: var(--bg);
+
+  min-height: 0;
+}
+
+/* =====================================================
+   Burbuja mensajes
+===================================================== */
+.selfMessage,
+.otherMessage {
+  max-width: 60%;
+  padding: 0.75rem 1rem;
+  border-radius: 1rem;
+  line-height: 1.35;
+  font-size: 0.95rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  word-break: break-word;
+}
+
+/* Mensaje propio */
+.selfMessage {
+  align-self: flex-end;
+  background: var(--gradient-self);
+  color: white;
+  border-bottom-right-radius: 0.2rem;
+}
+
+/* Mensaje del otro */
+.otherMessage {
+  align-self: flex-start;
+  background: var(--card);
+  color: var(--text);
+  border: 0.5px solid var(--border-light);
+  border-bottom-left-radius: 0.2rem;
+}
+
+/* =====================================================
+   Mensaje Placeholder (Sin chat seleccionado)
+===================================================== */
+.selectChatContainer {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.selectChatText {
+  text-align: center;
+  color: var(--text-light);
+  font-size: 1.1rem;
+  font-weight: 500;
+  max-width: 80%;
+  line-height: 1.5;
+}
+
+/* =====================================================
+   Input abajo
+===================================================== */
+.inputContainer {
+  padding: 1rem;
+  display: flex;
+  gap: 1rem;
+  background: var(--card);
+  border-top: 1px solid var(--border-light);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  flex-shrink: 0;
+}
+
+.inputChat {
+  flex: 1;
+  padding: 0 1rem;
+  height: 3rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-light);
+  background: linear-gradient(135deg, #ffffff 0%, #f5f5f7 100%);
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  font-size: 1rem;
+}
+
+.inputChat:focus {
+  background: #fff;
+  border-color: #007AFF;
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.12);
+}
+
+.sendMessage {
+  height: 2.6rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.sendMessage:hover {
+  transform: scale(1.12);
+}
+
+/* ================================
+   DARK MODE — iOS tokens
+================================ */
+.dark-mode {
+  --bg: #000000;
+  --card: #1C1C1E;
+  --card-soft: #2C2C2E;
+  --text: #FFFFFF;
+  --text-light: #8E8E93;
+  --border: #38383A;
+  --border-light: #2C2C2E;
+
+  --shadow: 0 10px 25px rgba(0, 0, 0, .6);
+  --shadow-md: 0 12px 28px rgba(0, 0, 0, 0.5);
+}
+
+.dark-mode .userChatMainContainer {
+  background: var(--bg);
+}
+
+.dark-mode .chatItemsContainer {
+  background: var(--card);
+  border-color: var(--border);
+  box-shadow: var(--shadow-md);
+}
+
+.dark-mode .chatSearchContainer {
+  background: var(--card-soft);
+}
+
+.dark-mode .chatSearchInput {
+  background: linear-gradient(135deg, #2C2C2E 0%, #1C1C1E 100%);
+  border-color: var(--border);
+  color: #FFFFFF;
+}
+
+.dark-mode .chatSearchInput::placeholder {
+  color: var(--text-light);
+}
+
+.dark-mode .chatSearchInput:focus {
+  border-color: #007AFF;
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.18);
+}
+
+.dark-mode .chatMatchContainer:hover {
+  background: var(--card-soft);
+}
+
+.dark-mode .chatNameContainer p {
+  color: #FFFFFF;
+}
+
+.dark-mode .messagesContainer {
+  background: var(--card);
+  border-color: var(--border);
+  box-shadow: var(--shadow-md);
+}
+
+.dark-mode .messagesTitle {
+  background: var(--card);
+  border-bottom-color: var(--border);
+  color: #FFFFFF;
+}
+
+.dark-mode .chatName {
+  color: #FFFFFF;
+}
+
+.dark-mode .actualMessageContainer {
+  background: var(--bg);
+}
+
+.dark-mode .otherMessage {
+  background: var(--card-soft);
+  border-color: var(--border);
+  color: #FFFFFF;
+}
+
+.dark-mode .selfMessage {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+}
+
+.dark-mode .inputContainer {
+  background: var(--card);
+  border-top-color: var(--border);
+}
+
+.dark-mode .inputChat {
+  background: linear-gradient(135deg, #2C2C2E 0%, #1C1C1E 100%);
+  border-color: var(--border);
+  color: #FFFFFF;
+}
+
+.dark-mode .inputChat::placeholder {
+  color: var(--text-light);
+}
+
+.dark-mode .inputChat:focus {
+  background: #2C2C2E;
+  border-color: #007AFF;
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.18);
+}
+
+.dark-mode .configMenu {
+  background: var(--card);
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+}
+
+.dark-mode .configMenu p {
+  color: #FFFFFF;
+}
+
+.dark-mode .configMenu p:hover {
+  background-color: var(--card-soft);
+}
+
+.dark-mode .configMenu .danger {
+  color: #f87171;
+}
+
+.dark-mode .configMenu .danger:hover {
+  background-color: rgba(248, 113, 113, 0.15);
+}
+
+.dark-mode .configButton {
+  background-color: transparent;
+  filter: invert(1);
+}
+
+.dark-mode .purpleMargin {
+  background: linear-gradient(var(--card), var(--card)) padding-box, var(--gradient-primary) border-box;
+}
+
+/* =========================================
+   RESPONSIVE USER CHAT
+========================================= */
+
+/* Tablet & Mobile */
+@media (max-width: 900px) {
+  :root {
+    --sidebar-width: 0px;
+  }
+
+  .userChatMainContainer {
+    flex-direction: column;
+    height: 100dvh;
+    padding: 12px;
+    padding-bottom: 80px;
+  }
+
+  .chatItemsContainer {
+    height: 32vh;
+    overflow-y: auto;
+    width: 100%;
+    min-width: unset;
+    border-radius: var(--radius-md);
+  }
+
+  .messagesContainer {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    border-radius: var(--radius-md);
+  }
+
+  .actualMessageContainer {
+    flex: 1;
+    overflow-y: auto;
+    min-height: 0;
+  }
+
+  .messagesTitle {
+    border-radius: var(--radius-md) var(--radius-md) 0 0;
+  }
+
+  .inputContainer {
+    border-radius: 0 0 var(--radius-md) var(--radius-md);
+  }
+}
+
+/* Mobile pequeño */
+@media (max-width: 420px) {
+  .chatItemsContainer {
+    max-height: 34dvh;
+    padding: 0.75rem;
+  }
+
+  .chatMatchContainer {
+    padding: 0.6rem;
+    gap: 0.75rem;
+  }
+
+  .userPhoto {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  .messagesTitle {
+    padding: 0.8rem 0.9rem;
+  }
+
+  .actualMessageContainer {
+    padding: 0.9rem;
+  }
+
+  .selfMessage,
+  .otherMessage {
+    max-width: 88%;
+    padding: 0.65rem 0.85rem;
+  }
+
+  .configMenu {
+    top: 54px;
+    right: 10px;
+  }
+}

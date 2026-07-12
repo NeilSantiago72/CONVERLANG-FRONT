@@ -1,0 +1,846 @@
+export const Translations = {
+  "ES": {
+    "dashboard": {
+      "settingMenu": {
+        "editProfile": "Editar Perfil",
+        "preferences": "Preferencias",
+        "logOut": "Cerrar Sesión"
+      },
+      "mainBox": {
+        "greeting": "Hola,  ",
+        "letUsBegin": "¡Empecemos!"
+      },
+      "matchSection": {
+        "recentMatches": "Matches Recientes:",
+        "deleteMatchWarning": "¿Estás seguro de que deseas eliminar este match?"
+      },
+      "servicesSection": {
+        "matchServiceTitle": "Iniciar Match",
+        "matchButton": "Match",
+        "matchCtaTitle": "¿Quieres practicar?",
+        "matchCtaText": "Haz clic aquí para encontrar personas nativas o fluidas que pueden enseñarte el idioma que buscas.",
+        "sessionsGraphicTitle": "Tus sesiones (últimos 30 días):",
+        "hireATeacherTitle": "Contratar a un profesor",
+        "premium": "Premium"
+      },
+      "footer": {
+        "aboutUs": "Sobre nosotros",
+        "mission": "Misión",
+        "efficacy": "Eficacia",
+        "termsAndPrivacy": "Términos y Privacidad",
+        "communityBlog": "Blog de la comunidad",
+        "terms": "Términos",
+        "helpAndSupport": "Ayuda y soporte",
+        "contact": "Contacto",
+        "questions": "Preguntas"
+      },
+      "navBar": {
+        "home": "Inicio",
+        "match": "Match",
+        "messages": "Mensajes",
+        "metrics": "Métricas"
+      }
+    },
+    "preferences": {
+      "preferencesMainTitle": "Preferencias",
+      "preferencesSubTitle": "Personaliza tu experiencia",
+      "darkModeTitle": "Tema oscuro",
+      "darkModeSubtitle": "Cambia el aspecto de la aplicación",
+      "languagesTitle": "Idioma",
+      "loadingSaveButton": "Guardando...",
+      "saveButton": "Guardar cambios",
+      "preferencesSuccess": "Preferencias actualizadas correctamente",
+      "preferencesNotSuccess": "No se pudieron guardar las preferencias"
+    },
+    "editProfile": {
+      "errorDeletePhoto": "Error al eliminar la foto",
+      "successDeletePhoto": "Foto eliminada!",
+      "errorUploadPhoto": "Error al subir la foto",
+      "successUploadPhoto": "Foto actualizada!",
+      "errorUploadProfile": "Error al actualizar",
+      "sucessUpdateProfile": "Perfil actualizado!",
+      "modifyProfileTitle": "Modificar Perfil",
+      "changePhoto": "Cambiar foto",
+      "deletePhoto": "Eliminar foto",
+      "name": "Nombre",
+      "lastname": "Apellido",
+      "email": "Email",
+      "nativeLanguage": "Idioma Nativo",
+      "targetLanguage": "Idioma a aprender",
+      "birthDate": "Fecha de nacimiento",
+      "description": "Descripción",
+      "saveChanges": "Guardar Cambios"
+    },
+    "matchModule": {
+      "matchModuleTitle": "Hagamos Match",
+      "matchButton": "Like",
+      "backToDashboard": "Volver",
+      "matchDescription": "Envía un Like a los usuarios con los que te gustaría practicar. Si ellos también te dan Like, ¡harán Match y podrán empezar a chatear!"
+    },
+    "metricsModule": {
+      "pageTitle": "Mis Métricas",
+      "backToDashboard": "Volver",
+      "overviewTitle": "Resumen General",
+      "preferredUser": "Usuario Preferido",
+      "noPreferredUser": "Aún no tienes un usuario preferido",
+      "preferredUserExplanation": "Tu usuario preferido es la persona con la que más interactúas.",
+      "interactions": "interacciones",
+      "avgPerCall": "Mensajes enviados por llamada",
+      "newMatches": "Matches nuevos (30 días)",
+      "countriesTitle": "Países de tus Matches",
+      "noCountries": "Haz match para ver la distribución de países",
+      "wordsTitle": "Palabras más usadas",
+      "noWords": "Empieza a chatear para ver tu vocabulario",
+      "yourTitle": "Tu Título:",
+      "noTitleYet": "Aún no tienes título",
+      "titleExplanationTitle": "Niveles de experiencia",
+      "beginnerDesc": "Beginner: Usuario que está comenzando su camino.",
+      "enthusiastDesc": "Enthusiast: Usuario entusiasta que participa activamente.",
+      "intermediateDesc": "Intermediate: Usuario con un nivel intermedio en intercambios.",
+      "advancedDesc": "Advanced: Usuario avanzado con amplia experiencia.",
+      "masterDesc": "Master: Usuario maestro que ha dominado el intercambio de idiomas."
+    },
+    "chatModule": {
+      "searchBarPlaceholder": "Buscar...",
+      "sendMessagePlaceholder": "Escribe un mensaje...",
+      "startACall": "Iniciar llamada",
+      "deleteMatch": "Eliminar match",
+      "reportUser": "Reportar usuario",
+      "confirmReport": "¿Estás seguro de que deseas reportar a este usuario? Tu reporte debe ser por causas como malas palabras, obscenidad o incumplimiento de los términos de uso.",
+      "reportSuccess": "Usuario reportado correctamente",
+      "backToDashboard": "Volver",
+      "selectChatPlaceholder": "Selecciona un chat para que empieces a chatear e interactuar con hablantes.",
+      "callInviteText": "inició una sesión de video. ¡Únete!",
+      "joinCall": "🎥 Unirse a la videollamada"
+    },
+    "videoModule": {
+      "chatTitle": "Chat con ",
+      "endCallAlert": "La otra persona terminó la llamada",
+      "you": "Tú",
+      "endCallButton": "Terminar la llamada",
+      "sendAMessageButton": "Enviar",
+      "messageInputPlaceholder": "Escribe un mensaje...",
+      "selectLanguage": "Selecciona el idioma a practicar",
+      "selectLanguageDesc": "Esto nos ayudará a configurar el reconocimiento de voz correctamente.",
+      "startSession": "Iniciar Sesión",
+      "cancelButton": "Cancelar",
+      "waitingForPartner": "Esperando a tu compañero...",
+      "waitingDesc": "Se ha enviado una invitación al chat. Tu compañero puede unirse en cualquier momento."
+    },
+    "callNotifications": {
+      "callEnded": "La llamada ha finalizado."
+    },
+    "notifications": {
+      "title": "Notificaciones",
+      "newLike": {
+        "title": "Nueva Solicitud de Match",
+        "content": "Quiere hacer match contigo."
+      },
+      "newMatch": {
+        "title": "¡Nuevo Match!",
+        "content": "Es tu nuevo match!"
+      }
+    },
+    "alert": {
+      "buttonText": "Entendido"
+    },
+    "footer": {
+      "tagline": "El mundo es tu aula. Habla con confianza.",
+      "company": {
+        "title": "Compañía",
+        "about": "Quiénes somos",
+        "blog": "Blog",
+        "careers": "Carreras"
+      },
+      "legal": {
+        "title": "Legal",
+        "terms": "Términos y condiciones",
+        "privacy": "Privacidad",
+        "cookies": "Cookies"
+      },
+      "support": {
+        "title": "Soporte",
+        "guide": "Guía básica",
+        "help": "Centro de ayuda",
+        "contact": "Contacto"
+      },
+      "copyright": "Todos los derechos reservados."
+    }
+  },
+
+  "EN": {
+    "dashboard": {
+      "settingMenu": {
+        "editProfile": "Edit Profile",
+        "preferences": "Preferences",
+        "logOut": "Log Out"
+      },
+      "mainBox": {
+        "greeting": "Hi, ",
+        "letUsBegin": "Let's get started!"
+      },
+      "matchSection": {
+        "recentMatches": "Recent Matches:",
+        "deleteMatchWarning": "Are you sure you want to delete this match?"
+      },
+      "servicesSection": {
+        "matchServiceTitle": "Start a Match",
+        "matchButton": "Match",
+        "matchCtaTitle": "Want to practice?",
+        "matchCtaText": "Click here to find native or fluent speakers who can teach you the language you are looking for.",
+        "sessionsGraphicTitle": "Your sessions (last 30 days):",
+        "hireATeacherTitle": "Hire a Teacher",
+        "premium": "Premium"
+      },
+      "footer": {
+        "aboutUs": "About Us",
+        "mission": "Mission",
+        "efficacy": "Effectiveness",
+        "termsAndPrivacy": "Terms & Privacy",
+        "communityBlog": "Community Blog",
+        "terms": "Terms",
+        "helpAndSupport": "Help & Support",
+        "contact": "Contact",
+        "questions": "Questions"
+      },
+      "navBar": {
+        "home": "Home",
+        "match": "Match",
+        "messages": "Messages",
+        "metrics": "Metrics"
+      }
+    },
+    "preferences": {
+      "preferencesMainTitle": "Preferences",
+      "preferencesSubTitle": "Customize your experience",
+      "darkModeTitle": "Dark Mode",
+      "darkModeSubtitle": "Change the app's appearance",
+      "languagesTitle": "Language",
+      "loadingSaveButton": "Saving...",
+      "saveButton": "Save changes",
+      "preferencesSuccess": "Preferences updated successfully",
+      "preferencesNotSuccess": "Preferences could not be saved"
+    },
+    "editProfile": {
+      "errorDeletePhoto": "Error deleting photo",
+      "successDeletePhoto": "Photo deleted!",
+      "errorUploadPhoto": "Error uploading photo",
+      "successUploadPhoto": "Photo updated!",
+      "errorUploadProfile": "Error updating profile",
+      "sucessUpdateProfile": "Profile updated!",
+      "modifyProfileTitle": "Edit Profile",
+      "changePhoto": "Change photo",
+      "deletePhoto": "Delete photo",
+      "name": "First Name",
+      "lastname": "Last Name",
+      "email": "Email",
+      "nativeLanguage": "Native Language",
+      "targetLanguage": "Language to learn",
+      "birthDate": "Date of birth",
+      "description": "Description",
+      "saveChanges": "Save Changes"
+    },
+    "matchModule": {
+      "matchModuleTitle": "Let's Match",
+      "matchButton": "Like",
+      "backToDashboard": "Back",
+      "matchDescription": "Send a Like to users you'd like to practice with. If they also Like you back, it's a Match and you can start chatting!"
+    },
+    "metricsModule": {
+      "pageTitle": "My Metrics",
+      "backToDashboard": "Back",
+      "overviewTitle": "Overview",
+      "preferredUser": "Preferred User",
+      "interactions": "interactions",
+      "noPreferredUser": "You don't have a preferred user yet",
+      "preferredUserExplanation": "Your preferred user is the person you interact with the most.",
+      "avgPerCall": "Messages sent per call",
+      "newMatches": "New matches (30 days)",
+      "countriesTitle": "Your Match Countries",
+      "noCountries": "Match with people to see country distribution",
+      "wordsTitle": "Most Used Words",
+      "noWords": "Start chatting to see your vocabulary",
+      "yourTitle": "Your Title:",
+      "noTitleYet": "You don't have a title yet",
+      "titleExplanationTitle": "Experience Levels",
+      "beginnerDesc": "Beginner: User who is starting their journey.",
+      "enthusiastDesc": "Enthusiast: Enthusiastic user who actively participates.",
+      "intermediateDesc": "Intermediate: User with an intermediate level in exchanges.",
+      "advancedDesc": "Advanced: Advanced user with extensive experience.",
+      "masterDesc": "Master: Master user who has mastered language exchange."
+    },
+    "chatModule": {
+      "searchBarPlaceholder": "Search...",
+      "sendMessagePlaceholder": "Type a message...",
+      "startACall": "Start call",
+      "deleteMatch": "Delete match",
+      "reportUser": "Report user",
+      "confirmReport": "Are you sure you want to report this user? Your report must be for reasons such as bad words, obscenity, or breach of terms of use.",
+      "reportSuccess": "User reported successfully",
+      "backToDashboard": "Back",
+      "selectChatPlaceholder": "Select a chat to start chatting and interacting with speakers.",
+      "callInviteText": "started a video session. Join now!",
+      "joinCall": "🎥 Join the video call"
+    },
+    "videoModule": {
+      "chatTitle": "Chat with ",
+      "endCallAlert": "The other person ended the call",
+      "you": "You",
+      "endCallButton": "End call",
+      "sendAMessageButton": "Send",
+      "messageInputPlaceholder": "Type a message...",
+      "selectLanguage": "Select the language to practice",
+      "selectLanguageDesc": "This will help us configure speech recognition correctly.",
+      "startSession": "Start Session",
+      "cancelButton": "Cancel",
+      "waitingForPartner": "Waiting for your partner...",
+      "waitingDesc": "An invite has been sent to the chat. Your partner can join at any time."
+    },
+    "callNotifications": {
+      "callEnded": "The call has ended."
+    },
+    "notifications": {
+      "title": "Notifications",
+      "newLike": {
+        "title": "New Match Request",
+        "content": "Wants to match with you."
+      },
+      "newMatch": {
+        "title": "New Match!",
+        "content": "Is your new match!"
+      }
+    },
+    "alert": {
+      "buttonText": "Got it"
+    },
+    "footer": {
+      "tagline": "The world is your classroom. Speak with confidence.",
+      "company": {
+        "title": "Company",
+        "about": "About Us",
+        "blog": "Blog",
+        "careers": "Careers"
+      },
+      "legal": {
+        "title": "Legal",
+        "terms": "Terms and Conditions",
+        "privacy": "Privacy",
+        "cookies": "Cookies"
+      },
+      "support": {
+        "title": "Support",
+        "guide": "Basic Guide",
+        "help": "Help Center",
+        "contact": "Contact"
+      },
+      "copyright": "All rights reserved."
+    }
+  },
+
+  "FR": {
+    "dashboard": {
+      "settingMenu": {
+        "editProfile": "Modifier le profil",
+        "preferences": "Préférences",
+        "logOut": "Se déconnecter"
+      },
+      "mainBox": {
+        "greeting": "Salut, ",
+        "letUsBegin": "Commençons !"
+      },
+      "matchSection": {
+        "recentMatches": "Matchs récents :",
+        "deleteMatchWarning": "Êtes-vous sûr(e) de vouloir supprimer ce match ?"
+      },
+      "servicesSection": {
+        "matchServiceTitle": "Lancer un match",
+        "matchButton": "Match",
+        "matchCtaTitle": "Envie de pratiquer ?",
+        "matchCtaText": "Cliquez ici pour trouver des locuteurs natifs ou bilingues qui peuvent vous enseigner la langue que vous recherchez.",
+        "sessionsGraphicTitle": "Vos sessions (30 derniers jours) :",
+        "hireATeacherTitle": "Engager un professeur",
+        "premium": "Premium"
+      },
+      "footer": {
+        "aboutUs": "À propos",
+        "mission": "Mission",
+        "efficacy": "Efficacité",
+        "termsAndPrivacy": "Conditions et confidentialité",
+        "communityBlog": "Blog de la communauté",
+        "terms": "Conditions",
+        "helpAndSupport": "Aide et support",
+        "contact": "Contact",
+        "questions": "Questions"
+      },
+      "navBar": {
+        "home": "Accueil",
+        "match": "Match",
+        "messages": "Messages",
+        "metrics": "Métriques"
+      }
+    },
+    "preferences": {
+      "preferencesMainTitle": "Préférences",
+      "preferencesSubTitle": "Personnalisez votre expérience",
+      "darkModeTitle": "Mode sombre",
+      "darkModeSubtitle": "Changez l’apparence de l’application",
+      "languagesTitle": "Langue",
+      "loadingSaveButton": "Enregistrement...",
+      "saveButton": "Enregistrer les modifications",
+      "preferencesSuccess": "Préférences mises à jour avec succès",
+      "preferencesNotSuccess": "Impossible d’enregistrer les préférences"
+    },
+    "editProfile": {
+      "errorDeletePhoto": "Erreur lors de la suppression de la photo",
+      "successDeletePhoto": "Photo supprimée !",
+      "errorUploadPhoto": "Erreur lors du téléchargement de la photo",
+      "successUploadPhoto": "Photo mise à jour !",
+      "errorUploadProfile": "Erreur lors de la mise à jour du profil",
+      "sucessUpdateProfile": "Profil mis à jour !",
+      "modifyProfileTitle": "Modifier le profil",
+      "changePhoto": "Changer la photo",
+      "deletePhoto": "Supprimer la photo",
+      "name": "Prénom",
+      "lastname": "Nom",
+      "email": "E-mail",
+      "nativeLanguage": "Langue maternelle",
+      "targetLanguage": "Langue à apprendre",
+      "birthDate": "Date de naissance",
+      "description": "Description",
+      "saveChanges": "Enregistrer les modifications"
+    },
+    "matchModule": {
+      "matchModuleTitle": "Faisons match",
+      "matchButton": "J’aime",
+      "backToDashboard": "Retour",
+      "matchDescription": "Envoyez un J'aime aux utilisateurs avec lesquels vous aimeriez pratiquer. S'ils vous aiment aussi en retour, c'est un Match et vous pouvez commencer à discuter !"
+    },
+    "metricsModule": {
+      "pageTitle": "Mes Métriques",
+      "backToDashboard": "Retour",
+      "overviewTitle": "Aperçu Général",
+      "preferredUser": "Utilisateur Préféré",
+      "interactions": "interactions",
+      "noPreferredUser": "Vous n'avez pas encore d'utilisateur préféré",
+      "preferredUserExplanation": "Votre utilisateur préféré est la personne avec laquelle vous interagissez le plus.",
+      "avgPerCall": "Messages envoyés par appel",
+      "newMatches": "Nouveaux matchs (30 jours)",
+      "countriesTitle": "Pays de vos Matchs",
+      "noCountries": "Faites des matchs pour voir la répartition par pays",
+      "wordsTitle": "Mots les plus utilisés",
+      "noWords": "Commencez à chatter pour voir votre vocabulaire",
+      "yourTitle": "Votre Titre:",
+      "noTitleYet": "Vous n'avez pas encore de titre",
+      "titleExplanationTitle": "Niveaux d'expérience",
+      "beginnerDesc": "Beginner: Utilisateur qui commence son parcours.",
+      "enthusiastDesc": "Enthusiast: Utilisateur enthousiaste qui participe activement.",
+      "intermediateDesc": "Intermediate: Utilisateur ayant un niveau intermédiaire.",
+      "advancedDesc": "Advanced: Utilisateur avancé avec une grande expérience.",
+      "masterDesc": "Master: Utilisateur maître des échanges linguistiques."
+    },
+    "chatModule": {
+      "searchBarPlaceholder": "Rechercher...",
+      "sendMessagePlaceholder": "Écrivez un message...",
+      "startACall": "Démarrer un appel",
+      "deleteMatch": "Supprimer le match",
+      "reportUser": "Signaler l'utilisateur",
+      "confirmReport": "Êtes-vous sûr(e) de vouloir signaler cet utilisateur ? Votre signalement doit être motivé par des raisons telles que des gros mots, l'obscénité ou le non-respect des conditions d'utilisation.",
+      "reportSuccess": "Utilisateur signalé avec succès",
+      "backToDashboard": "Retour",
+      "selectChatPlaceholder": "Sélectionnez un chat pour commencer à discuter et à interagir avec les locuteurs.",
+      "callInviteText": "a lancé une session vidéo. Rejoignez !",
+      "joinCall": "🎥 Rejoindre l'appel vidéo"
+    },
+    "videoModule": {
+      "chatTitle": "Chat avec ",
+      "endCallAlert": "L’autre personne a mis fin à l’appel",
+      "you": "Vous",
+      "endCallButton": "Terminer l’appel",
+      "sendAMessageButton": "Envoyer",
+      "messageInputPlaceholder": "Écrivez un message...",
+      "selectLanguage": "Sélectionnez la langue à pratiquer",
+      "selectLanguageDesc": "Cela nous aidera à configurer correctement la reconnaissance vocale.",
+      "startSession": "Démarrer la session",
+      "cancelButton": "Annuler",
+      "waitingForPartner": "En attente de votre partenaire...",
+      "waitingDesc": "Une invitation a été envoyée au chat. Votre partenaire peut rejoindre à tout moment."
+    },
+    "callNotifications": {
+      "callEnded": "L'appel est terminé."
+    },
+    "notifications": {
+      "title": "Notifications",
+      "newLike": {
+        "title": "Nouvelle demande de match",
+        "content": "Veut matcher avec vous."
+      },
+      "newMatch": {
+        "title": "Nouveau Match !",
+        "content": "Est votre nouveau match !"
+      }
+    },
+    "alert": {
+      "buttonText": "Compris"
+    },
+    "footer": {
+      "tagline": "Le monde est votre salle de classe. Parlez avec confiance.",
+      "company": {
+        "title": "Entreprise",
+        "about": "À propos",
+        "blog": "Blog",
+        "careers": "Carrières"
+      },
+      "legal": {
+        "title": "Légal",
+        "terms": "Conditions générales",
+        "privacy": "Confidentialité",
+        "cookies": "Cookies"
+      },
+      "support": {
+        "title": "Assistance",
+        "guide": "Guide de base",
+        "help": "Centre d'aide",
+        "contact": "Contact"
+      },
+      "copyright": "Tous droits réservés."
+    }
+  },
+
+  "PT": {
+    "dashboard": {
+      "settingMenu": {
+        "editProfile": "Editar Perfil",
+        "preferences": "Preferências",
+        "logOut": "Sair"
+      },
+      "mainBox": {
+        "greeting": "Olá, ",
+        "letUsBegin": "Vamos começar!"
+      },
+      "matchSection": {
+        "recentMatches": "Matches recentes:",
+        "deleteMatchWarning": "Tem certeza de que deseja excluir este match?"
+      },
+      "servicesSection": {
+        "matchServiceTitle": "Iniciar Match",
+        "matchButton": "Match",
+        "matchCtaTitle": "Quer praticar?",
+        "matchCtaText": "Clique aqui para encontrar falantes nativos ou fluentes que podem te ensinar o idioma que você procura.",
+        "sessionsGraphicTitle": "Suas sessões (últimos 30 dias):",
+        "hireATeacherTitle": "Contratar um professor",
+        "premium": "Premium"
+      },
+      "footer": {
+        "aboutUs": "Sobre nós",
+        "mission": "Missão",
+        "efficacy": "Eficácia",
+        "termsAndPrivacy": "Termos e Privacidade",
+        "communityBlog": "Blog da comunidade",
+        "terms": "Termos",
+        "helpAndSupport": "Ajuda e suporte",
+        "contact": "Contato",
+        "questions": "Perguntas"
+      },
+      "navBar": {
+        "home": "Início",
+        "match": "Match",
+        "messages": "Mensagens",
+        "metrics": "Métricas"
+      }
+    },
+    "preferences": {
+      "preferencesMainTitle": "Preferências",
+      "preferencesSubTitle": "Personalize sua experiência",
+      "darkModeTitle": "Modo escuro",
+      "darkModeSubtitle": "Altere a aparência do aplicativo",
+      "languagesTitle": "Idioma",
+      "loadingSaveButton": "Salvando...",
+      "saveButton": "Salvar alterações",
+      "preferencesSuccess": "Preferências atualizadas com sucesso",
+      "preferencesNotSuccess": "Não foi possível salvar as preferências"
+    },
+    "editProfile": {
+      "errorDeletePhoto": "Erro ao excluir a foto",
+      "successDeletePhoto": "Foto excluída!",
+      "errorUploadPhoto": "Erro ao enviar a foto",
+      "successUploadPhoto": "Foto atualizada!",
+      "errorUploadProfile": "Erro ao atualizar o perfil",
+      "sucessUpdateProfile": "Perfil atualizado!",
+      "modifyProfileTitle": "Editar Perfil",
+      "changePhoto": "Alterar foto",
+      "deletePhoto": "Excluir foto",
+      "name": "Nome",
+      "lastname": "Sobrenome",
+      "email": "E-mail",
+      "nativeLanguage": "Idioma nativo",
+      "targetLanguage": "Idioma para aprender",
+      "birthDate": "Data de nascimento",
+      "description": "Descrição",
+      "saveChanges": "Salvar alterações"
+    },
+    "matchModule": {
+      "matchModuleTitle": "Vamos dar match",
+      "matchButton": "Curtir",
+      "backToDashboard": "Voltar",
+      "matchDescription": "Envie um Curtir para usuários com os quais você gostaria de praticar. Se eles também curtirem você de volta, é um Match e vocês podem começar a conversar!"
+    },
+    "metricsModule": {
+      "pageTitle": "Minhas Métricas",
+      "backToDashboard": "Voltar",
+      "overviewTitle": "Visão Geral",
+      "preferredUser": "Usuário Preferido",
+      "interactions": "interações",
+      "noPreferredUser": "Você ainda não tem um usuário preferido",
+      "preferredUserExplanation": "Seu usuário preferido é a pessoa com quem você mais interage.",
+      "avgPerCall": "Mensagens enviadas por chamada",
+      "newMatches": "Novos matches (30 dias)",
+      "countriesTitle": "Países dos seus Matches",
+      "noCountries": "Faça match para ver a distribuição de países",
+      "wordsTitle": "Palavras mais usadas",
+      "noWords": "Comece a conversar para ver seu vocabulário",
+      "yourTitle": "Seu Título:",
+      "noTitleYet": "Você ainda não tem um título",
+      "titleExplanationTitle": "Níveis de Experiência",
+      "beginnerDesc": "Beginner: Usuário que está começando sua jornada.",
+      "enthusiastDesc": "Enthusiast: Usuário entusiasta que participa ativamente.",
+      "intermediateDesc": "Intermediate: Usuário com nível intermediário em intercâmbios.",
+      "advancedDesc": "Advanced: Usuário avançado com ampla experiência.",
+      "masterDesc": "Master: Usuário mestre no intercâmbio de idiomas."
+    },
+    "chatModule": {
+      "searchBarPlaceholder": "Pesquisar...",
+      "sendMessagePlaceholder": "Escreva uma mensagem...",
+      "startACall": "Iniciar chamada",
+      "deleteMatch": "Excluir match",
+      "reportUser": "Denunciar usuário",
+      "confirmReport": "Tem certeza de que deseja denunciar este usuário? Sua denúncia deve ser por motivos como palavrões, obscenidade ou descumprimento dos termos de uso.",
+      "reportSuccess": "Usuário denunciado com sucesso",
+      "backToDashboard": "Voltar",
+      "selectChatPlaceholder": "Selecione um chat para começar a conversar e interagir com os falantes.",
+      "callInviteText": "iniciou uma sessão de vídeo. Participe!",
+      "joinCall": "🎥 Entrar na videochamada"
+    },
+    "videoModule": {
+      "chatTitle": "Chat com ",
+      "endCallAlert": "A outra pessoa encerrou a chamada",
+      "you": "Você",
+      "endCallButton": "Encerrar chamada",
+      "sendAMessageButton": "Enviar",
+      "messageInputPlaceholder": "Escreva uma mensagem...",
+      "selectLanguage": "Selecione o idioma para praticar",
+      "selectLanguageDesc": "Isso nos ajudará a configurar o reconhecimento de voz corretamente.",
+      "startSession": "Iniciar Sessão",
+      "cancelButton": "Cancelar",
+      "waitingForPartner": "Aguardando seu parceiro...",
+      "waitingDesc": "Um convite foi enviado ao chat. Seu parceiro pode entrar a qualquer momento."
+    },
+    "callNotifications": {
+      "callEnded": "A chamada foi encerrada."
+    },
+    "notifications": {
+      "title": "Notificações",
+      "newLike": {
+        "title": "Nova Solicitação de Match",
+        "content": "Quer dar match com você."
+      },
+      "newMatch": {
+        "title": "Novo Match!",
+        "content": "É o seu novo match!"
+      }
+    },
+    "alert": {
+      "buttonText": "Entendido"
+    },
+    "footer": {
+      "tagline": "O mundo é sua sala de aula. Fale com confiança.",
+      "company": {
+        "title": "Empresa",
+        "about": "Sobre nós",
+        "blog": "Blog",
+        "careers": "Carreiras"
+      },
+      "legal": {
+        "title": "Jurídico",
+        "terms": "Termos e condições",
+        "privacy": "Privacidade",
+        "cookies": "Cookies"
+      },
+      "support": {
+        "title": "Suporte",
+        "guide": "Guia básico",
+        "help": "Central de ajuda",
+        "contact": "Contato"
+      },
+      "copyright": "Todos os direitos reservados."
+    }
+  },
+
+  "DE": {
+    "dashboard": {
+      "settingMenu": {
+        "editProfile": "Profil bearbeiten",
+        "preferences": "Einstellungen",
+        "logOut": "Abmelden"
+      },
+      "mainBox": {
+        "greeting": "Hallo, ",
+        "letUsBegin": "Los geht's!"
+      },
+      "matchSection": {
+        "recentMatches": "Letzte Matches:",
+        "deleteMatchWarning": "Bist du sicher, dass du dieses Match löschen möchtest?"
+      },
+      "servicesSection": {
+        "matchServiceTitle": "Match starten",
+        "matchButton": "Match",
+        "matchCtaTitle": "Möchtest du üben?",
+        "matchCtaText": "Klicke hier, um Muttersprachler oder fließend Sprechende zu finden, die dir die gesuchte Sprache beibringen können.",
+        "sessionsGraphicTitle": "Deine Sitzungen (letzte 30 Tage):",
+        "hireATeacherTitle": "Einen Lehrer engagieren",
+        "premium": "Premium"
+      },
+      "footer": {
+        "aboutUs": "Über uns",
+        "mission": "Mission",
+        "efficacy": "Wirksamkeit",
+        "termsAndPrivacy": "Nutzungsbedingungen & Datenschutz",
+        "communityBlog": "Community-Blog",
+        "terms": "Nutzungsbedingungen",
+        "helpAndSupport": "Hilfe & Support",
+        "contact": "Kontakt",
+        "questions": "Fragen"
+      },
+      "navBar": {
+        "home": "Startseite",
+        "match": "Match",
+        "messages": "Nachrichten",
+        "metrics": "Metriken"
+      }
+    },
+    "preferences": {
+      "preferencesMainTitle": "Einstellungen",
+      "preferencesSubTitle": "Personalisiere dein Erlebnis",
+      "darkModeTitle": "Dunkler Modus",
+      "darkModeSubtitle": "Ändere das Erscheinungsbild der App",
+      "languagesTitle": "Sprache",
+      "loadingSaveButton": "Wird gespeichert...",
+      "saveButton": "Änderungen speichern",
+      "preferencesSuccess": "Einstellungen wurden erfolgreich aktualisiert",
+      "preferencesNotSuccess": "Einstellungen konnten nicht gespeichert werden"
+    },
+    "editProfile": {
+      "errorDeletePhoto": "Fehler beim Löschen des Fotos",
+      "successDeletePhoto": "Foto gelöscht!",
+      "errorUploadPhoto": "Fehler beim Hochladen des Fotos",
+      "successUploadPhoto": "Foto aktualisiert!",
+      "errorUploadProfile": "Fehler beim Aktualisieren des Profils",
+      "sucessUpdateProfile": "Profil aktualisiert!",
+      "modifyProfileTitle": "Profil bearbeiten",
+      "changePhoto": "Foto ändern",
+      "deletePhoto": "Foto löschen",
+      "name": "Vorname",
+      "lastname": "Nachname",
+      "email": "E-Mail",
+      "nativeLanguage": "Muttersprache",
+      "targetLanguage": "Sprache zum Lernen",
+      "birthDate": "Geburtsdatum",
+      "description": "Beschreibung",
+      "saveChanges": "Änderungen speichern"
+    },
+    "matchModule": {
+      "matchModuleTitle": "Lass uns matchen",
+      "matchButton": "Gefällt mir",
+      "backToDashboard": "Zurück",
+      "matchDescription": "Sende Benutzern, mit denen du üben möchtest, ein Gefällt mir. Wenn sie dir auch ein Gefällt mir geben, ist es ein Match und ihr könnt anfangen zu chatten!"
+    },
+    "metricsModule": {
+      "pageTitle": "Meine Metriken",
+      "backToDashboard": "Zurück",
+      "overviewTitle": "Übersicht",
+      "preferredUser": "Bevorzugter Benutzer",
+      "interactions": "Interaktionen",
+      "noPreferredUser": "Du hast noch keinen bevorzugten Benutzer",
+      "preferredUserExplanation": "Dein bevorzugter Nutzer ist die Person, mit der du am meisten interagierst.",
+      "avgPerCall": "Nachrichten pro Anruf",
+      "newMatches": "Neue Matches (30 Tage)",
+      "countriesTitle": "Länder deiner Matches",
+      "noCountries": "Mache Matches um die Länderverteilung zu sehen",
+      "wordsTitle": "Meistverwendete Wörter",
+      "noWords": "Beginne zu chatten um deinen Wortschatz zu sehen",
+      "yourTitle": "Dein Titel:",
+      "noTitleYet": "Du hast noch keinen Titel",
+      "titleExplanationTitle": "Erfahrungsstufen",
+      "beginnerDesc": "Beginner: Ein Benutzer, der seine Reise beginnt.",
+      "enthusiastDesc": "Enthusiast: Begeisterter Benutzer, der aktiv teilnimmt.",
+      "intermediateDesc": "Intermediate: Benutzer mit mittlerem Niveau.",
+      "advancedDesc": "Advanced: Fortgeschrittener Benutzer mit viel Erfahrung.",
+      "masterDesc": "Master: Meisterbenutzer im Sprachaustausch."
+    },
+    "chatModule": {
+      "searchBarPlaceholder": "Suchen...",
+      "sendMessagePlaceholder": "Nachricht schreiben...",
+      "startACall": "Anruf starten",
+      "deleteMatch": "Match löschen",
+      "reportUser": "Benutzer melden",
+      "confirmReport": "Sind Sie sicher, dass Sie diesen Benutzer melden möchten? Ihre Meldung muss aus Gründen wie Schimpfwörtern, Obszönität oder Verstoß gegen die Nutzungsbedingungen erfolgen.",
+      "reportSuccess": "Benutzer erfolgreich gemeldet",
+      "backToDashboard": "Zurück",
+      "selectChatPlaceholder": "Wählen Sie einen Chat aus, um mit dem Chatten und Interagieren mit Sprechern zu beginnen.",
+      "callInviteText": "hat eine Videositzung gestartet. Komm dazu!",
+      "joinCall": "🎥 Am Videoanruf teilnehmen"
+    },
+    "videoModule": {
+      "chatTitle": "Chat mit ",
+      "endCallAlert": "Die andere Person hat den Anruf beendet",
+      "you": "Du",
+      "endCallButton": "Anruf beenden",
+      "sendAMessageButton": "Senden",
+      "messageInputPlaceholder": "Nachricht schreiben...",
+      "selectLanguage": "Wähle die Sprache zum Üben",
+      "selectLanguageDesc": "Dies hilft uns, die Spracherkennung richtig zu konfigurieren.",
+      "startSession": "Sitzung Starten",
+      "cancelButton": "Abbrechen",
+      "waitingForPartner": "Warte auf deinen Partner...",
+      "waitingDesc": "Eine Einladung wurde im Chat gesendet. Dein Partner kann jederzeit beitreten."
+    },
+    "callNotifications": {
+      "callEnded": "Der Anruf wurde beendet."
+    },
+    "notifications": {
+      "title": "Benachrichtigungen",
+      "newLike": {
+        "title": "Neue Match-Anfrage",
+        "content": "Möchte mit dir matchen."
+      },
+      "newMatch": {
+        "title": "Neues Match!",
+        "content": "Ist dein neues Match!"
+      }
+    },
+    "alert": {
+      "buttonText": "Verstanden"
+    },
+    "footer": {
+      "tagline": "Die Welt ist dein Klassenzimmer. Sprich mit Selbstvertrauen.",
+      "company": {
+        "title": "Unternehmen",
+        "about": "Über uns",
+        "blog": "Blog",
+        "careers": "Karriere"
+      },
+      "legal": {
+        "title": "Rechtliches",
+        "terms": "Nutzungsbedingungen",
+        "privacy": "Datenschutz",
+        "cookies": "Cookies"
+      },
+      "support": {
+        "title": "Support",
+        "guide": "Grundlegende Anleitung",
+        "help": "Hilfecenter",
+        "contact": "Kontakt"
+      },
+      "copyright": "Alle Rechte vorbehalten."
+    }
+  }
+};
